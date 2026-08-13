@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Voice AI API credits and account plans storefront." />
+  <meta name="theme-color" content="#08090d" />
+  <title>VoiceStack Store — Voice AI Credits & Plans</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="VoiceStack Store home">
+      <span class="brand-mark">VS</span>
+      <span>VoiceStack Store</span>
+    </a>
+    <nav class="nav">
+      <a href="#api">API Credits</a>
+      <a href="#accounts">Accounts</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="button button-small button-ghost" href="#contact">Contact</a>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="eyebrow">VOICE AI INFRASTRUCTURE</div>
+      <h1>Simple plans for<br><span>Voice AI builders.</span></h1>
+      <p class="hero-copy">
+        API credit packages and premium account options for testing,
+        prototyping and deploying voice applications.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="#api">View pricing</a>
+        <a class="button button-secondary" href="#contact">Request an order</a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>50K–1M</strong><span>API credit tiers</span></div>
+        <div><strong>Monthly</strong><span>API packages</span></div>
+        <div><strong>Annual</strong><span>Pro option</span></div>
+      </div>
+    </section>
+
+    <section id="api" class="section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">ELEVENLABS API</div>
+          <h2>Choose your monthly credit tier</h2>
+        </div>
+        <p>Built for experiments, applications and higher-volume voice workloads.</p>
+      </div>
+
+      <div class="pricing-grid" id="api-products"></div>
+    </section>
+
+    <section id="accounts" class="section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">PREMIUM ACCOUNTS</div>
+          <h2>Account plans</h2>
+        </div>
+        <p>Additional options for teams and creators who prefer account-based access.</p>
+      </div>
+
+      <div class="account-grid" id="account-products"></div>
+    </section>
+
+    <section class="section process">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">HOW IT WORKS</div>
+          <h2>Three straightforward steps</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Select a plan</h3>
+          <p>Choose an API credit tier or account option that matches your usage.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Contact us</h3>
+          <p>Send the plan name and quantity using your preferred contact channel.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Delivery & support</h3>
+          <p>Delivery details, account eligibility and support terms are confirmed before fulfillment.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">FAQ</div>
+          <h2>Before you order</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Are these official ElevenLabs or Deepgram plans?</summary>
+          <p>No. This storefront is an independent service and is not affiliated with, endorsed by, or sponsored by ElevenLabs or Deepgram.</p>
+        </details>
+        <details>
+          <summary>Can pricing change?</summary>
+          <p>Yes. Availability, provider policies, exchange rates, quotas and service conditions can change. Final order details should be confirmed before payment.</p>
+        </details>
+        <details>
+          <summary>What does “up to $200” for Deepgram mean?</summary>
+          <p>The listed offer indicates account credit of up to $200 where applicable. Exact eligibility and available credit should be confirmed before purchase.</p>
+        </details>
+        <details>
+          <summary>Can I use the API for commercial products?</summary>
+          <p>Usage must comply with the applicable provider terms, acceptable-use requirements, licensing rules and local law.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-card">
+      <div>
+        <div class="eyebrow">GET STARTED</div>
+        <h2>Ready to order?</h2>
+        <p>Replace the placeholder links below with your Telegram, email, Discord or checkout page.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button button-primary" id="telegram-link" href="https://t.me/christiangrey922" target="_blank" rel="noopener">Telegram</a>
+        <a class="button button-secondary" id="email-link" href="mailto:sales@example.com">Email</a>
+      </div>
+    </section>
+
+    <section class="section legal-note">
+      <p>
+        <strong>Important:</strong> Only offer account transfers, API access, credits or managed services
+        when permitted by the relevant provider's current Terms of Service. Brand names and trademarks
+        belong to their respective owners.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand">
+      <span class="brand-mark">VS</span>
+      <span>VoiceStack Store</span>
+    </div>
+    <p>Independent Voice AI storefront.</p>
+    <p>© <span id="year"></span> VoiceStack Store.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
